@@ -1,0 +1,2 @@
+# linkshorty
+for kubernetes project
